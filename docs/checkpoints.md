@@ -118,7 +118,7 @@ Browser-only saves to localStorage on the device. Mock API sends an HTTP request
 
 | What you see | What to do |
 | --- | --- |
-| GitHub shows 404 or clone says repository not found | Sign in with the account that was given access. With GitHub CLI, run `gh auth status` to check. If the account cannot open the repo in GitHub, follow the access steps in [Get the course](get-the-course.md). |
+| GitHub shows 404 or clone says repository not found | Open the [current public course](https://github.com/TerenceMKH/antigravity-activity-checklist) from your browser. Use **Code → Download ZIP** or copy the HTTPS clone command from [Get the course](get-the-course.md). |
 | `npm` is missing or `node --version` is outside the supported 24.x range | Install the course's Node.js version, close and reopen the terminal, then check both versions again. On Windows, use `npm.cmd` in place of `npm` if PowerShell blocks `npm.ps1`. |
 | `package.json` cannot be found | Open a terminal in the cloned course folder. It should contain the README and `package.json`. |
 | The browser says it cannot connect | Leave the start command running and open the exact address printed in that terminal. The addresses in this guide are for the same computer as the terminal. |
