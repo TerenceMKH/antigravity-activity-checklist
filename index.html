@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Activity checklist</title>
+    <link rel="stylesheet" href="/src/style.css">
+    <script type="module" src="/src/app.js"></script>
+  </head>
+  <body data-checkpoint="api">
+    <main>
+      <header>
+        <h1>Activity checklist</h1>
+        <p id="storage"></p>
+      </header>
+
+      <form id="add-item">
+        <label for="title">New item</label>
+        <div class="form-row">
+          <input id="title" name="title" placeholder="Prepare 10 name tags" required>
+          <button id="add-button" type="submit" disabled>Add item</button>
+        </div>
+        <p id="form-error" role="alert" hidden></p>
+      </form>
+
+      <section aria-labelledby="items-heading">
+        <h2 id="items-heading">Items</h2>
+        <p id="status" role="status">Loading items…</p>
+        <ul id="items"></ul>
+        <button id="retry" type="button" hidden>Retry loading</button>
+      </section>
+
+      <noscript>Enable JavaScript to use the checklist.</noscript>
+    </main>
+  </body>
+</html>
