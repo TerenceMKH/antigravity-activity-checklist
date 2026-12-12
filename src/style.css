@@ -24,6 +24,7 @@ h1 { font-size: clamp(1.65rem, 6vw, 2.5rem); line-height: 1.15; }
 h2 { font-size: 1.25rem; }
 header p, #status { color: #46564e; }
 header p { margin-block-start: 0.5rem; }
+#checkpoint-name { color: #185d43; font-weight: 650; }
 
 form, section { margin-block-start: 1.75rem; }
 form > label { font-weight: 650; }

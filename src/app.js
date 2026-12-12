@@ -2,13 +2,36 @@ import { apiStore } from "./api-store.js";
 import { browserStore } from "./browser-store.js";
 import { cleanTitle, titleError } from "./title.js";
 
-const checkpoint = document.body.dataset.checkpoint;
-const store = checkpoint === "browser" ? browserStore : apiStore;
-const storageLabels = {
-  browser: "Items are stored in this browser.",
-  mock: "Items are stored in the mock server until it restarts.",
-  api: "Items are saved to the server database.",
+const mode = document.body.dataset.checkpoint;
+const store = mode === "browser" ? browserStore : apiStore;
+const checkpoints = {
+  browser: {
+    name: "1. Browser-only",
+    storage: "Items are stored in this browser profile.",
+    exercise: "Add an item, tick it, and reload. Then check the list in a fresh browser profile.",
+  },
+  mock: {
+    name: "2. Mock API",
+    storage: "Items are shared until the mock server restarts.",
+    exercise: "Open Network in your browser tools and add an item. Look for POST /api/items and status 201.",
+  },
+  d1: {
+    name: "3. Local D1",
+    storage: "Items are saved in the local D1 database.",
+    exercise: "Add an item, restart the server, then confirm the item is still here.",
+  },
+  rehearsal: {
+    name: "4. Hosted rehearsal",
+    storage: "Items are saved in a separate local practice database.",
+    exercise: "Add a different item. Compare this list with Local D1 to check that they are separate.",
+  },
+  hosted: {
+    name: "4. Hosted",
+    storage: "Items are saved in the hosted practice database.",
+    exercise: "Add an item, reload, and confirm it is still here. Use made-up items for practice.",
+  },
 };
+const checkpoint = checkpoints[mode] ?? checkpoints.d1;
 
 const form = document.getElementById("add-item");
 const titleInput = document.getElementById("title");
@@ -20,7 +43,9 @@ const retry = document.getElementById("retry");
 let loaded = false;
 let adding = false;
 
-document.getElementById("storage").textContent = storageLabels[checkpoint];
+document.getElementById("checkpoint-name").textContent = checkpoint.name;
+document.getElementById("storage").textContent = checkpoint.storage;
+document.getElementById("checkpoint-exercise").textContent = checkpoint.exercise;
 
 function addRow(item) {
   const row = document.createElement("li");
