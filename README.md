@@ -4,19 +4,14 @@ Start with a checklist that remembers items in one browser. Follow the same item
 
 ## Start here
 
-1. Sign in to GitHub and confirm you can open this private repository. If GitHub shows a 404, check which account is signed in. With the correct account, you need repository access before you can clone.
-2. Install [Node.js 24 LTS](https://nodejs.org/en/download), version 24.22.0 or later in the 24.x line and [Git](https://git-scm.com/downloads). Install [GitHub CLI](https://cli.github.com/) if you use the clone command below. On the repo page, **Code → Open with GitHub Desktop** also works if you use [GitHub Desktop](https://desktop.github.com/).
-3. In Terminal on macOS or Linux, or PowerShell on Windows, run these lines one at a time. Skip the first line if GitHub CLI is already signed in with the right account. Sign-in opens GitHub in your browser. The clone creates a local folder.
+1. Follow [Get the course from GitHub](docs/get-the-course.md) to create a free account if you need one, then download a ZIP or clone the repo.
+2. Install [Node.js 24 LTS](https://nodejs.org/en/download), version 24.22.0 or later in the 24.x line. Open Terminal on macOS or Linux, or PowerShell on Windows, in the course folder containing `README.md` and `package.json`.
+3. Run these commands. Node should print a supported 24.x version, and npm should print a version number.
 
    ```sh
-   gh auth login --hostname github.com --web --git-protocol https
-   gh repo clone TerenceMKH/antigravity-activity-checklist
-   cd antigravity-activity-checklist
    node --version
    npm --version
    ```
-
-   If you used GitHub Desktop, open a terminal in its local clone and run the three version commands. Before continuing, check that `node --version` shows a supported 24.x version and that `npm --version` prints a version number.
 
 4. Start the first checkpoint from the course folder. Leave that terminal open, then open [the checklist on port 4318](http://127.0.0.1:4318/) in your browser. You should see **Browser-only** and an empty list in a fresh browser profile.
 

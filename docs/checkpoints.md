@@ -78,9 +78,12 @@ Press **Ctrl+C**, then [make your own change](#finish-with-antigravity).
 ## Finish with Antigravity
 
 1. Install the [Antigravity App](https://antigravity.google/download) and sign in if needed. Open the cloned folder using **New Project → Add Folder → Create**. Select **Local mode** when prompted and start with **Request Review**. Select only the clone as the working folder. [Antigravity quickstart](https://antigravity.google/docs/getting-started/) · [Agent permissions](https://antigravity.google/docs/permissions/)
-2. Create a local practice branch. This keeps your exercise separate from the branch you cloned.
+2. Create a local practice branch. If you cloned the repo, run the final command below only. If you used a ZIP, install [Git](https://git-scm.com/downloads) and run all four commands in the extracted course folder. The first three commands create a local history and save the starting files. If Git asks for an identity, [set your Git name](https://docs.github.com/en/get-started/git-basics/setting-your-username-in-git) and [commit email](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address), then retry the commit.
 
    ```sh
+   git init -b main
+   git add .
+   git commit -m "Save course starting point"
    git switch -c practice/clear-empty-list
    ```
 
@@ -115,7 +118,7 @@ Browser-only saves to localStorage on the device. Mock API sends an HTTP request
 
 | What you see | What to do |
 | --- | --- |
-| GitHub shows 404 or clone says repository not found | Sign in with the account that was given access. With GitHub CLI, run `gh auth status` to check. If the account cannot open the repo in GitHub, repository access is still needed. |
+| GitHub shows 404 or clone says repository not found | Sign in with the account that was given access. With GitHub CLI, run `gh auth status` to check. If the account cannot open the repo in GitHub, follow the access steps in [Get the course](get-the-course.md). |
 | `npm` is missing or `node --version` is outside the supported 24.x range | Install the course's Node.js version, close and reopen the terminal, then check both versions again. On Windows, use `npm.cmd` in place of `npm` if PowerShell blocks `npm.ps1`. |
 | `package.json` cannot be found | Open a terminal in the cloned course folder. It should contain the README and `package.json`. |
 | The browser says it cannot connect | Leave the start command running and open the exact address printed in that terminal. The addresses in this guide are for the same computer as the terminal. |
