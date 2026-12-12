@@ -4,7 +4,7 @@ Start with a checklist that remembers items in one browser. Follow the same item
 
 ## Start here
 
-1. Follow [Get the course from GitHub](docs/get-the-course.md) to create a free account if you need one, then download a ZIP or clone the repo.
+1. On the [course repository](https://github.com/TerenceMKH/antigravity-activity-checklist), select **Code → Download ZIP** and extract it. For Git clone or optional account setup, see [Get the course from GitHub](docs/get-the-course.md).
 2. Install [Node.js 24 LTS](https://nodejs.org/en/download), version 24.22.0 or later in the 24.x line. Open Terminal on macOS or Linux, or PowerShell on Windows, in the course folder containing `README.md` and `package.json`.
 3. Run these commands. Node should print a supported 24.x version, and npm should print a version number.
 
